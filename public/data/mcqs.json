@@ -1,0 +1,4908 @@
+{
+  "topics": [
+    {
+      "name": "Computer Networks and Cloud Computing",
+      "weightage": 10
+    },
+    {
+      "name": "Programming (C++/Java/Python)",
+      "weightage": 10
+    },
+    {
+      "name": "Data Structures & Algorithms",
+      "weightage": 10
+    },
+    {
+      "name": "Operating Systems",
+      "weightage": 5
+    },
+    {
+      "name": "Software Engineering",
+      "weightage": 10
+    },
+    {
+      "name": "Web Development",
+      "weightage": 10
+    },
+    {
+      "name": "AI / Machine Learning and Data Analytics",
+      "weightage": 10
+    },
+    {
+      "name": "Cyber Security",
+      "weightage": 5
+    },
+    {
+      "name": "Databases",
+      "weightage": 10
+    },
+    {
+      "name": "Problem Solving And Analytical Skills",
+      "weightage": 20
+    }
+  ],
+  "questions": [
+    {
+      "id": "CN1",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "Which of the following refers to the physical path over which a message travels?",
+      "options": {
+        "a": "Protocol",
+        "b": "Medium",
+        "c": "Signal",
+        "d": "Node"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CN2",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "In which transmission mode can data be transmitted in both directions, but not at the same time?",
+      "options": {
+        "a": "Simplex",
+        "b": "Half-duplex",
+        "c": "Full-duplex",
+        "d": "Multiplex"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN3",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "Which of the following is not a characteristic of data communication?",
+      "options": {
+        "a": "Delivery",
+        "b": "Accuracy",
+        "c": "Timeliness",
+        "d": "Redundancy"
+      },
+      "answer": "d",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN4",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is the process of converting digital data to digital signals?",
+      "options": {
+        "a": "Line coding",
+        "b": "Block coding",
+        "c": "Scrambling",
+        "d": "Modulation"
+      },
+      "answer": "a",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CN5",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "Which network topology requires a central controller or hub?",
+      "options": {
+        "a": "Star",
+        "b": "Mesh",
+        "c": "Ring",
+        "d": "Bus"
+      },
+      "answer": "a",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CN6",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "A network that covers a geographic area such as a city is called a:",
+      "options": {
+        "a": "LAN",
+        "b": "PAN",
+        "c": "MAN",
+        "d": "WAN"
+      },
+      "answer": "c",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CN7",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "In the OSI model, which layer is responsible for the physical delivery of the bit stream?",
+      "options": {
+        "a": "Data Link Layer",
+        "b": "Network Layer",
+        "c": "Physical Layer",
+        "d": "Transport Layer"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN8",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "Which device is used to connect two completely different networks together?",
+      "options": {
+        "a": "Switch",
+        "b": "Hub",
+        "c": "Bridge",
+        "d": "Router"
+      },
+      "answer": "d",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CN9",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "Which protocol provides reliable, connection-oriented service?",
+      "options": {
+        "a": "UDP",
+        "b": "TCP",
+        "c": "IP",
+        "d": "ICMP"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CN10",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "Which cryptographic protocol is standard for securing data transmitted over the internet?",
+      "options": {
+        "a": "WEP",
+        "b": "TLS/SSL",
+        "c": "IPsec",
+        "d": "SSH"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN11",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "Which cloud service model provides a platform allowing customers to develop, run, and manage applications?",
+      "options": {
+        "a": "IaaS",
+        "b": "PaaS",
+        "c": "SaaS",
+        "d": "DaaS"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN12",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "A cloud infrastructure operated solely for a single organization is known as a:",
+      "options": {
+        "a": "Public cloud",
+        "b": "Community cloud",
+        "c": "Hybrid cloud",
+        "d": "Private cloud"
+      },
+      "answer": "d",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CN13",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "Which of the following is a key characteristic of cloud computing?",
+      "options": {
+        "a": "Fixed resource allocation",
+        "b": "Manual scaling",
+        "c": "On-demand self-service",
+        "d": "Dedicated physical servers"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN14",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "In cloud computing, what does SaaS stand for?",
+      "options": {
+        "a": "Storage as a Service",
+        "b": "System as a Service",
+        "c": "Software as a Service",
+        "d": "Server as a Service"
+      },
+      "answer": "c",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CN15",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "Which network security concept ensures that information is not altered by unauthorized persons?",
+      "options": {
+        "a": "Confidentiality",
+        "b": "Integrity",
+        "c": "Availability",
+        "d": "Authentication"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN16",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "A system designed to prevent unauthorized access to or from a private network is called a:",
+      "options": {
+        "a": "Router",
+        "b": "Switch",
+        "c": "Firewall",
+        "d": "Gateway"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN17",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "Which cryptographic approach uses two different keys for encryption and decryption?",
+      "options": {
+        "a": "Symmetric-key cryptography",
+        "b": "Asymmetric-key cryptography",
+        "c": "Hash functions",
+        "d": "Block ciphers"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CN18",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "A type of cyber attack that overloads a system's resources to make it unavailable to users is known as:",
+      "options": {
+        "a": "Phishing",
+        "b": "Man-in-the-middle",
+        "c": "Spoofing",
+        "d": "DDoS"
+      },
+      "answer": "d",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN19",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "Which technology separates the network control plane from the forwarding plane?",
+      "options": {
+        "a": "MPLS",
+        "b": "SDN",
+        "c": "ATM",
+        "d": "ISDN"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CN20",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What does NFV stand for in the context of modern networking?",
+      "options": {
+        "a": "Network Function Virtualization",
+        "b": "Next Forwarding Vector",
+        "c": "Node Flow Verification",
+        "d": "Network File Volume"
+      },
+      "answer": "a",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PROG1",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is the process of finding and fixing errors in a computer program called?",
+      "options": {
+        "a": "Compiling",
+        "b": "Debugging",
+        "c": "Executing",
+        "d": "Interpreting"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG2",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "Which of the following translates high-level source code into machine code all at once before execution?",
+      "options": {
+        "a": "Interpreter",
+        "b": "Assembler",
+        "c": "Compiler",
+        "d": "Linker"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG3",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is an algorithm?",
+      "options": {
+        "a": "A specific programming language",
+        "b": "A physical hardware component",
+        "c": "A step-by-step procedure to solve a problem",
+        "d": "A type of syntax error"
+      },
+      "answer": "c",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG4",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "Which of the following is considered a low-level programming language?",
+      "options": {
+        "a": "Python",
+        "b": "Java",
+        "c": "C++",
+        "d": "Assembly Language"
+      },
+      "answer": "d",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG5",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "Which data type is typically used to store exclusively true or false values?",
+      "options": {
+        "a": "Integer",
+        "b": "Float",
+        "c": "Boolean",
+        "d": "String"
+      },
+      "answer": "c",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG6",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "In dynamically typed languages like Python, when is the data type of a variable determined?",
+      "options": {
+        "a": "At compile time",
+        "b": "At runtime",
+        "c": "When the program is installed",
+        "d": "It is never explicitly determined"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG7",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What does the modulo operator (%) do?",
+      "options": {
+        "a": "Performs standard mathematical division",
+        "b": "Returns the remainder of a division operation",
+        "c": "Calculates the percentage",
+        "d": "Multiplies two numbers"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG8",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "Which of the following is classified as a logical operator?",
+      "options": {
+        "a": "+",
+        "b": "==",
+        "c": "&&",
+        "d": "="
+      },
+      "answer": "c",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG9",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "Which control structure is used to execute a block of code repeatedly as long as a specified condition evaluates to true?",
+      "options": {
+        "a": "if statement",
+        "b": "switch statement",
+        "c": "while loop",
+        "d": "break statement"
+      },
+      "answer": "c",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG10",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What keyword is used in Java and C++ to indicate that a method or function does not return any value?",
+      "options": {
+        "a": "null",
+        "b": "empty",
+        "c": "void",
+        "d": "static"
+      },
+      "answer": "c",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "DSA1",
+      "topic": "Data Structures & Algorithms",
+      "question": "Which asymptotic notation is used to represent the tight upper bound of an algorithm's time complexity?",
+      "options": {
+        "a": "Omega notation (Ω)",
+        "b": "Theta notation (Θ)",
+        "c": "Big-O notation (O)",
+        "d": "Little-o notation (o)"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA2",
+      "topic": "Data Structures & Algorithms",
+      "question": "Which of the following linear data structures operates on the Last-In, First-Out (LIFO) principle?",
+      "options": {
+        "a": "Queue",
+        "b": "Stack",
+        "c": "Linked List",
+        "d": "Array"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "DSA3",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is the primary prerequisite for applying binary search on an array?",
+      "options": {
+        "a": "The array must contain only integers",
+        "b": "The array must be unsorted",
+        "c": "The array must be sorted",
+        "d": "The array must have an even number of elements"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA4",
+      "topic": "Data Structures & Algorithms",
+      "question": "Which sorting algorithm heavily relies on the 'Divide and Conquer' paradigm and partitions the array using a pivot element?",
+      "options": {
+        "a": "Bubble Sort",
+        "b": "Insertion Sort",
+        "c": "Selection Sort",
+        "d": "Quick Sort"
+      },
+      "answer": "d",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DSA5",
+      "topic": "Data Structures & Algorithms",
+      "question": "In hashing, which technique resolves collisions by storing multiple elements in the same hash table slot using a linked list?",
+      "options": {
+        "a": "Linear Probing",
+        "b": "Quadratic Probing",
+        "c": "Separate Chaining",
+        "d": "Double Hashing"
+      },
+      "answer": "c",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DSA6",
+      "topic": "Data Structures & Algorithms",
+      "question": "In an AVL tree, what are the only permissible values for the balance factor of any given node?",
+      "options": {
+        "a": "-2, -1, 0",
+        "b": "-1, 0, 1",
+        "c": "0, 1, 2",
+        "d": "-2, 0, 2"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DSA7",
+      "topic": "Data Structures & Algorithms",
+      "question": "Which graph algorithm is used to find the shortest path from a single source node to all other nodes in a weighted graph?",
+      "options": {
+        "a": "Kruskal's Algorithm",
+        "b": "Prim's Algorithm",
+        "c": "Depth-First Search (DFS)",
+        "d": "Dijkstra's Algorithm"
+      },
+      "answer": "d",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DSA8",
+      "topic": "Data Structures & Algorithms",
+      "question": "What are the two key characteristics a problem must possess to be solvable using Dynamic Programming?",
+      "options": {
+        "a": "Optimal substructure and overlapping subproblems",
+        "b": "Greedy choice property and optimal substructure",
+        "c": "Divide and conquer and memoization",
+        "d": "Non-deterministic polynomial time and verification"
+      },
+      "answer": "a",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS1",
+      "topic": "Operating Systems",
+      "question": "Which of the following is the core component of an Operating System that manages system resources and remains in memory at all times?",
+      "options": {
+        "a": "Shell",
+        "b": "Kernel",
+        "c": "Compiler",
+        "d": "Command Line Interface"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "OS2",
+      "topic": "Operating Systems",
+      "question": "What data structure does the OS use to store all the information about a specific process?",
+      "options": {
+        "a": "Process Control Block (PCB)",
+        "b": "File Allocation Table (FAT)",
+        "c": "Page Table",
+        "d": "Interrupt Vector"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "OS3",
+      "topic": "Operating Systems",
+      "question": "Which CPU scheduling algorithm allocates the CPU to each process for a fixed time interval called a time quantum?",
+      "options": {
+        "a": "First-Come, First-Served (FCFS)",
+        "b": "Shortest Job Next (SJN)",
+        "c": "Round Robin (RR)",
+        "d": "Priority Scheduling"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "OS4",
+      "topic": "Operating Systems",
+      "question": "Unlike separate processes, multiple threads within the same process automatically share which of the following?",
+      "options": {
+        "a": "Program Counter and Stack",
+        "b": "Registers and Program Counter",
+        "c": "Data section, Code section, and OS resources",
+        "d": "Thread ID and Stack pointer"
+      },
+      "answer": "c",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS5",
+      "topic": "Operating Systems",
+      "question": "Which synchronization tool is an integer variable that is accessed only through two standard atomic operations: wait() and signal()?",
+      "options": {
+        "a": "Monitor",
+        "b": "Semaphore",
+        "c": "Mutex Lock",
+        "d": "Deadlock"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS6",
+      "topic": "Operating Systems",
+      "question": "Which of the following is NOT one of the four necessary conditions for a deadlock to occur?",
+      "options": {
+        "a": "Mutual Exclusion",
+        "b": "Hold and Wait",
+        "c": "Preemption",
+        "d": "Circular Wait"
+      },
+      "answer": "c",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS7",
+      "topic": "Operating Systems",
+      "question": "What is the phenomenon called when a system spends more time paging than executing processes?",
+      "options": {
+        "a": "Fragmentation",
+        "b": "Segmentation",
+        "c": "Thrashing",
+        "d": "Context Switching"
+      },
+      "answer": "c",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS8",
+      "topic": "Operating Systems",
+      "question": "Which mechanism allows peripherals to transfer data directly to or from memory without passing through the CPU?",
+      "options": {
+        "a": "Direct Memory Access (DMA)",
+        "b": "Spooling",
+        "c": "Polling",
+        "d": "Interrupt-driven I/O"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE1",
+      "topic": "Software Engineering",
+      "question": "Which software process model follows a strictly linear and sequential approach?",
+      "options": {
+        "a": "Agile Model",
+        "b": "Spiral Model",
+        "c": "Waterfall Model",
+        "d": "Iterative Model"
+      },
+      "answer": "c",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SE2",
+      "topic": "Software Engineering",
+      "question": "In the Scrum Agile framework, who is primarily responsible for managing the Product Backlog?",
+      "options": {
+        "a": "Scrum Master",
+        "b": "Development Team",
+        "c": "Project Manager",
+        "d": "Product Owner"
+      },
+      "answer": "d",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE3",
+      "topic": "Software Engineering",
+      "question": "What is the primary document produced during Requirements Engineering phase?",
+      "options": {
+        "a": "System Architecture Document (SAD)",
+        "b": "Software Requirements Specification (SRS)",
+        "c": "Test Plan",
+        "d": "Project Charter"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SE4",
+      "topic": "Software Engineering",
+      "question": "In software design, what is the ideal relationship regarding module interdependence?",
+      "options": {
+        "a": "High coupling, high cohesion",
+        "b": "Low coupling, low cohesion",
+        "c": "Low coupling, high cohesion",
+        "d": "High coupling, low cohesion"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE5",
+      "topic": "Software Engineering",
+      "question": "Which software architecture pattern has three main components: data logic, user interface, and application logic?",
+      "options": {
+        "a": "Client-Server",
+        "b": "Peer-to-Peer",
+        "c": "Microservices",
+        "d": "Model-View-Controller (MVC)"
+      },
+      "answer": "d",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE6",
+      "topic": "Software Engineering",
+      "question": "Which type of software testing requires knowledge of the internal code structure?",
+      "options": {
+        "a": "Black-box testing",
+        "b": "White-box testing",
+        "c": "Acceptance testing",
+        "d": "System testing"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE7",
+      "topic": "Software Engineering",
+      "question": "What is the process of testing to ensure recent code changes have not introduced new bugs?",
+      "options": {
+        "a": "Integration Testing",
+        "b": "Unit Testing",
+        "c": "Regression Testing",
+        "d": "Stress Testing"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE8",
+      "topic": "Software Engineering",
+      "question": "Which type of software maintenance modifies software to keep it usable in a new computing environment?",
+      "options": {
+        "a": "Corrective maintenance",
+        "b": "Adaptive maintenance",
+        "c": "Perfective maintenance",
+        "d": "Preventive maintenance"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB1",
+      "topic": "Web Development",
+      "question": "Which HTTP method is considered idempotent and used primarily to retrieve data?",
+      "options": {
+        "a": "POST",
+        "b": "GET",
+        "c": "PATCH",
+        "d": "CONNECT"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "WEB2",
+      "topic": "Web Development",
+      "question": "Which CSS property is essential for implementing a flexible layout?",
+      "options": {
+        "a": "float",
+        "b": "display: flex",
+        "c": "position: absolute",
+        "d": "z-index"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB3",
+      "topic": "Web Development",
+      "question": "What is the output of evaluating `typeof null` in JavaScript?",
+      "options": {
+        "a": "\"null\"",
+        "b": "\"undefined\"",
+        "c": "\"object\"",
+        "d": "\"boolean\""
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB4",
+      "topic": "Web Development",
+      "question": "Which of the following is a common technique to prevent Cross-Site Request Forgery (CSRF) attacks?",
+      "options": {
+        "a": "Hashing passwords",
+        "b": "Using Anti-CSRF tokens",
+        "c": "Minifying JavaScript",
+        "d": "SQL string escaping"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "WEB5",
+      "topic": "Web Development",
+      "question": "What does HTTP stand for?",
+      "options": {
+        "a": "HyperText Transfer Protocol",
+        "b": "High Transfer Text Protocol",
+        "c": "HyperText Transmission Process",
+        "d": "High Tech Text Protocol"
+      },
+      "answer": "a",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "WEB6",
+      "topic": "Web Development",
+      "question": "What is CORS?",
+      "options": {
+        "a": "A programming language",
+        "b": "Cross-Origin Resource Sharing",
+        "c": "A type of database",
+        "d": "A web server"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB7",
+      "topic": "Web Development",
+      "question": "What is a REST API?",
+      "options": {
+        "a": "A type of database",
+        "b": "An architectural style for web services",
+        "c": "A programming framework",
+        "d": "A security protocol"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB8",
+      "topic": "Web Development",
+      "question": "Which of the following is a NoSQL database?",
+      "options": {
+        "a": "MySQL",
+        "b": "PostgreSQL",
+        "c": "MongoDB",
+        "d": "Oracle"
+      },
+      "answer": "c",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "DB1",
+      "topic": "Databases",
+      "question": "In a relational database model, what is the function of a primary key?",
+      "options": {
+        "a": "It uniquely identifies each record in a table",
+        "b": "It establishes a referential link between two tables",
+        "c": "It is used exclusively to improve retrieval speed",
+        "d": "It enforces data type validation rules"
+      },
+      "answer": "a",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "DB2",
+      "topic": "Databases",
+      "question": "Which SQL clause is required to filter the results of an aggregate function?",
+      "options": {
+        "a": "WHERE",
+        "b": "ORDER BY",
+        "c": "HAVING",
+        "d": "GROUP BY"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DB3",
+      "topic": "Databases",
+      "question": "The systematic process of organizing a database to minimize redundancy is called:",
+      "options": {
+        "a": "Indexing",
+        "b": "Sharding",
+        "c": "Normalization",
+        "d": "Hashing"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DB4",
+      "topic": "Databases",
+      "question": "In database transaction management, the ACID acronym stands for:",
+      "options": {
+        "a": "Accuracy, Consistency, Isolation, Durability",
+        "b": "Atomicity, Consistency, Isolation, Durability",
+        "c": "Authentication, Concurrency, Integrity, Data",
+        "d": "Atomicity, Concurrency, Isolation, Dependencies"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CS1",
+      "topic": "Cyber Security",
+      "question": "An attack that relies on socially engineering a user into clicking a deceptive link is known as:",
+      "options": {
+        "a": "Phishing",
+        "b": "Ransomware",
+        "c": "DDoS",
+        "d": "SQL Injection"
+      },
+      "answer": "a",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CS2",
+      "topic": "Cyber Security",
+      "question": "What does the principle of \"Defense in Depth\" refer to?",
+      "options": {
+        "a": "Using a single, impenetrable perimeter firewall",
+        "b": "Layering multiple security controls throughout an IT system",
+        "c": "Relying solely on physical security barriers",
+        "d": "Ensuring data backups are stored securely offsite"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CS3",
+      "topic": "Cyber Security",
+      "question": "Which default network port is typically used for Secure Shell (SSH) connections?",
+      "options": {
+        "a": "21",
+        "b": "22",
+        "c": "80",
+        "d": "443"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CS4",
+      "topic": "Cyber Security",
+      "question": "Which cryptographic approach uses two different keys for encryption and decryption?",
+      "options": {
+        "a": "Symmetric-key cryptography",
+        "b": "Asymmetric-key cryptography",
+        "c": "Hash functions",
+        "d": "Block ciphers"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "AI1",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What does the acronym AI stand for?",
+      "options": {
+        "a": "Automated Intelligence",
+        "b": "Artificial Intelligence",
+        "c": "Advanced Integration",
+        "d": "Algorithm Interpretation"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI2",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "Which type of machine learning uses labeled data to train the model?",
+      "options": {
+        "a": "Unsupervised Learning",
+        "b": "Reinforcement Learning",
+        "c": "Supervised Learning",
+        "d": "Self-learning"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI3",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is the primary goal of exploratory data analysis (EDA)?",
+      "options": {
+        "a": "To train complex neural networks",
+        "b": "To understand data characteristics and identify patterns",
+        "c": "To deploy machine learning models",
+        "d": "To eliminate all outliers from data"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI4",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "Which metric is commonly used to evaluate the performance of a classification model?",
+      "options": {
+        "a": "Mean Squared Error (MSE)",
+        "b": "F1-Score",
+        "c": "R-squared",
+        "d": "Standard Deviation"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PS1",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is the first step in the problem-solving process?",
+      "options": {
+        "a": "Implement a solution immediately",
+        "b": "Understand and define the problem clearly",
+        "c": "Test the solution",
+        "d": "Optimize the solution"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PS2",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "Which problem-solving technique breaks down a large problem into smaller, manageable subproblems?",
+      "options": {
+        "a": "Brute force",
+        "b": "Divide and conquer",
+        "c": "Greedy approach",
+        "d": "Linear search"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PS3",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What does Big-O notation help determine in algorithm analysis?",
+      "options": {
+        "a": "The exact number of operations performed",
+        "b": "The worst-case time complexity as input size grows",
+        "c": "The number of lines of code",
+        "d": "The programming language used"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PS4",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "When approaching a real-world problem, which of the following is the most important consideration?",
+      "options": {
+        "a": "Using the most complex algorithm available",
+        "b": "Understanding stakeholder requirements and constraints",
+        "c": "Writing code as quickly as possible",
+        "d": "Ignoring edge cases for simplicity"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CN21",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is the bandwidth required for a T1 transmission line?",
+      "options": {
+        "a": "256 kbps",
+        "b": "1.544 Mbps",
+        "c": "10 Mbps",
+        "d": "100 Mbps"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN22",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "Which type of cable is primarily used in modern Ethernet networks?",
+      "options": {
+        "a": "Coaxial cable",
+        "b": "Fiber optic cable",
+        "c": "Twisted pair cable",
+        "d": "Satellite link"
+      },
+      "answer": "c",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CN23",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What does the MAC address stand for?",
+      "options": {
+        "a": "Maximum Access Control",
+        "b": "Media Access Control",
+        "c": "Machine Access Code",
+        "d": "Main Address Configuration"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CN24",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "In TCP/IP model, which layer is equivalent to OSI layers 5, 6, and 7?",
+      "options": {
+        "a": "Application layer",
+        "b": "Transport layer",
+        "c": "Internet layer",
+        "d": "Link layer"
+      },
+      "answer": "a",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CN25",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "Which protocol is used for sending emails?",
+      "options": {
+        "a": "IMAP",
+        "b": "SMTP",
+        "c": "POP3",
+        "d": "SNMP"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CN26",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is the primary purpose of DNS?",
+      "options": {
+        "a": "To encrypt network traffic",
+        "b": "To translate domain names to IP addresses",
+        "c": "To manage file transfers",
+        "d": "To authenticate users"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CN27",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "In wireless networks, what does SSID represent?",
+      "options": {
+        "a": "Service Set Identification",
+        "b": "Secure Signal Identification",
+        "c": "System Service Integration",
+        "d": "Signal Strength Indicator"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN28",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "Which cloud deployment model is accessible to the general public?",
+      "options": {
+        "a": "Private cloud",
+        "b": "Community cloud",
+        "c": "Public cloud",
+        "d": "Hybrid cloud"
+      },
+      "answer": "c",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CN29",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is VPN primarily used for?",
+      "options": {
+        "a": "To increase internet speed",
+        "b": "To create a secure encrypted connection over public networks",
+        "c": "To eliminate the need for firewalls",
+        "d": "To replace routers"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN30",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "Which attack intercepts and alters data during transmission?",
+      "options": {
+        "a": "Denial of Service",
+        "b": "Man-in-the-Middle",
+        "c": "Password cracking",
+        "d": "Social engineering"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG11",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is a function?",
+      "options": {
+        "a": "A syntax error",
+        "b": "A reusable block of code that performs a specific task",
+        "c": "A variable type",
+        "d": "A loop structure"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG12",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is the advantage of using a loop instead of writing the same code multiple times?",
+      "options": {
+        "a": "It runs faster",
+        "b": "It reduces code duplication and improves maintainability",
+        "c": "It uses less memory",
+        "d": "It is syntactically required"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG13",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "In object-oriented programming, what is encapsulation?",
+      "options": {
+        "a": "Combining related functions into one block",
+        "b": "Hiding internal details and exposing only necessary functionality",
+        "c": "Creating multiple objects from a single class",
+        "d": "Inheritance from parent classes"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG14",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is polymorphism in OOP?",
+      "options": {
+        "a": "The ability of an object to take multiple forms",
+        "b": "Creating multiple classes",
+        "c": "Writing multiple functions",
+        "d": "Using multiple variables"
+      },
+      "answer": "a",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PROG15",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "Which type of error occurs when the program is executed?",
+      "options": {
+        "a": "Compile-time error",
+        "b": "Syntax error",
+        "c": "Runtime error",
+        "d": "Logic error may be caught as runtime error"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG16",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is a string in programming?",
+      "options": {
+        "a": "A single character",
+        "b": "A sequence of characters",
+        "c": "A data structure for storing numbers",
+        "d": "A type of loop"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG17",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What does 'try-catch' block do in exception handling?",
+      "options": {
+        "a": "It tries to execute code and catches errors if they occur",
+        "b": "It prevents all errors",
+        "c": "It catches all types of errors automatically",
+        "d": "It is used only in Python"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG18",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is a library or module in programming?",
+      "options": {
+        "a": "A single function",
+        "b": "A collection of pre-written code providing specific functionality",
+        "c": "A type of variable",
+        "d": "A syntax rule"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG19",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is garbage collection?",
+      "options": {
+        "a": "Deleting unused files",
+        "b": "Automatic memory management that frees unused memory",
+        "c": "Removing comments from code",
+        "d": "Optimizing algorithm performance"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG20",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is the main advantage of using Version Control Systems?",
+      "options": {
+        "a": "To make code run faster",
+        "b": "To track code changes and collaborate with team members",
+        "c": "To eliminate all bugs",
+        "d": "To reduce memory usage"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA9",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is an array?",
+      "options": {
+        "a": "A structure that stores multiple elements of the same type sequentially",
+        "b": "A single data element",
+        "c": "A type of sorting algorithm",
+        "d": "A method to access memory"
+      },
+      "answer": "a",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "DSA10",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is the time complexity of accessing an element in an array by index?",
+      "options": {
+        "a": "O(n)",
+        "b": "O(log n)",
+        "c": "O(1)",
+        "d": "O(n²)"
+      },
+      "answer": "c",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "DSA11",
+      "topic": "Data Structures & Algorithms",
+      "question": "Which data structure is best suited for implementing a queue?",
+      "options": {
+        "a": "Stack",
+        "b": "Queue (FIFO principle)",
+        "c": "Binary tree",
+        "d": "Graph"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "DSA12",
+      "topic": "Data Structures & Algorithms",
+      "question": "In a linked list, what does a node contain?",
+      "options": {
+        "a": "Only data",
+        "b": "Only pointers",
+        "c": "Data and pointer(s) to next/previous node(s)",
+        "d": "Index and value"
+      },
+      "answer": "c",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "DSA13",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is the average case time complexity of linear search?",
+      "options": {
+        "a": "O(1)",
+        "b": "O(log n)",
+        "c": "O(n)",
+        "d": "O(n²)"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA14",
+      "topic": "Data Structures & Algorithms",
+      "question": "Which sorting algorithm is the most efficient for small datasets?",
+      "options": {
+        "a": "Merge Sort",
+        "b": "Quick Sort",
+        "c": "Insertion Sort",
+        "d": "Heap Sort"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA15",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is a hash table collision?",
+      "options": {
+        "a": "When two elements hash to the same index",
+        "b": "When memory is full",
+        "c": "When sorting fails",
+        "d": "When a pointer is null"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA16",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is a binary tree?",
+      "options": {
+        "a": "A tree where each node has at most two children",
+        "b": "A tree with only two nodes",
+        "c": "A linear data structure",
+        "d": "A tree with binary values"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "OS9",
+      "topic": "Operating Systems",
+      "question": "What is a process in an operating system?",
+      "options": {
+        "a": "A program in execution",
+        "b": "A file stored on disk",
+        "c": "A system utility",
+        "d": "A type of thread"
+      },
+      "answer": "a",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "OS10",
+      "topic": "Operating Systems",
+      "question": "What is context switching?",
+      "options": {
+        "a": "Changing programming language",
+        "b": "Saving the state of one process and loading another",
+        "c": "Managing memory allocation",
+        "d": "Handling interrupts"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "OS11",
+      "topic": "Operating Systems",
+      "question": "Which part of memory is typically faster to access?",
+      "options": {
+        "a": "RAM",
+        "b": "Hard Disk",
+        "c": "Cache",
+        "d": "ROM"
+      },
+      "answer": "c",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "OS12",
+      "topic": "Operating Systems",
+      "question": "What is a semaphore used for in operating systems?",
+      "options": {
+        "a": "File management",
+        "b": "Process synchronization and mutual exclusion",
+        "c": "Memory allocation",
+        "d": "Interrupt handling"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "SE9",
+      "topic": "Software Engineering",
+      "question": "What does a Software Requirements Specification (SRS) document contain?",
+      "options": {
+        "a": "System architecture details",
+        "b": "Complete description of system requirements and constraints",
+        "c": "Test cases and results",
+        "d": "Code implementation details"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE10",
+      "topic": "Software Engineering",
+      "question": "What is the primary goal of code review?",
+      "options": {
+        "a": "To delay project delivery",
+        "b": "To identify bugs and ensure code quality before deployment",
+        "c": "To check if code is written in correct language",
+        "d": "To test performance"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE11",
+      "topic": "Software Engineering",
+      "question": "What is continuous integration (CI)?",
+      "options": {
+        "a": "Merging code changes frequently with automated testing",
+        "b": "Writing code continuously",
+        "c": "Testing without stopping",
+        "d": "Never stopping development"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE12",
+      "topic": "Software Engineering",
+      "question": "In UML, what does a class diagram represent?",
+      "options": {
+        "a": "Process flow",
+        "b": "Classes, their attributes, methods, and relationships",
+        "c": "Database schema only",
+        "d": "User interactions"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB9",
+      "topic": "Web Development",
+      "question": "What does HTML stand for?",
+      "options": {
+        "a": "Hyper Text Markup Language",
+        "b": "High Tech Modern Language",
+        "c": "Home Tool Markup Language",
+        "d": "Hyperlinks and Text Markup Language"
+      },
+      "answer": "a",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "WEB10",
+      "topic": "Web Development",
+      "question": "What is the purpose of CSS in web development?",
+      "options": {
+        "a": "To structure HTML content",
+        "b": "To add styling and layout to web pages",
+        "c": "To create databases",
+        "d": "To handle server requests"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "WEB11",
+      "topic": "Web Development",
+      "question": "What is the difference between inline and block elements in CSS?",
+      "options": {
+        "a": "No difference",
+        "b": "Block elements take full width, inline elements take only necessary width",
+        "c": "Inline elements are inside block elements",
+        "d": "Block elements are used for text only"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB12",
+      "topic": "Web Development",
+      "question": "What is AJAX used for?",
+      "options": {
+        "a": "Cleaning web pages",
+        "b": "Asynchronous communication with server without reloading the page",
+        "c": "Adding JavaScript to HTML",
+        "d": "Styling elements"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB13",
+      "topic": "Web Development",
+      "question": "What does JSON stand for?",
+      "options": {
+        "a": "Java Script Object Notation",
+        "b": "Just System Object Number",
+        "c": "JavaScript Online Notation",
+        "d": "Java Server Object Network"
+      },
+      "answer": "a",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "WEB14",
+      "topic": "Web Development",
+      "question": "What is the purpose of a session in web development?",
+      "options": {
+        "a": "To store permanent data",
+        "b": "To track user interactions during a browsing session",
+        "c": "To create databases",
+        "d": "To render HTML"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB15",
+      "topic": "Web Development",
+      "question": "What is a domain name used for?",
+      "options": {
+        "a": "Storing files",
+        "b": "Identifying a website on the internet",
+        "c": "Creating databases",
+        "d": "Running JavaScript"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI5",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is a neural network?",
+      "options": {
+        "a": "A computer network",
+        "b": "A computational model inspired by biological neural networks",
+        "c": "A database structure",
+        "d": "A type of algorithm for sorting"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI6",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What does overfitting mean in machine learning?",
+      "options": {
+        "a": "The model learns the training data too well, including its noise",
+        "b": "The model does not learn",
+        "c": "The model uses too much memory",
+        "d": "The model runs slowly"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI7",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is clustering in unsupervised learning?",
+      "options": {
+        "a": "Organizing data into groups with similar characteristics",
+        "b": "Labeling data points",
+        "c": "Removing outliers",
+        "d": "Sorting data"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI8",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is feature scaling used for?",
+      "options": {
+        "a": "To increase data size",
+        "b": "To normalize features to a similar scale",
+        "c": "To remove features",
+        "d": "To add new features"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI9",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is the confusion matrix used for?",
+      "options": {
+        "a": "To confuse the model",
+        "b": "To evaluate classification model performance",
+        "c": "To store data",
+        "d": "To display network architecture"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI10",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is the difference between precision and recall?",
+      "options": {
+        "a": "They are the same",
+        "b": "Precision is true positives/all positives; Recall is true positives/all predicted positives",
+        "c": "Precision measures accuracy; Recall measures speed",
+        "d": "Recall is always higher than precision"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CS5",
+      "topic": "Cyber Security",
+      "question": "What is a vulnerability in cyber security?",
+      "options": {
+        "a": "A successful attack",
+        "b": "A weakness or flaw that can be exploited",
+        "c": "A type of firewall",
+        "d": "A security protocol"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CS6",
+      "topic": "Cyber Security",
+      "question": "What does a Firewall do?",
+      "options": {
+        "a": "Prevents all access to the network",
+        "b": "Monitors and controls incoming and outgoing network traffic",
+        "c": "Creates viruses",
+        "d": "Stores data"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CS7",
+      "topic": "Cyber Security",
+      "question": "What is malware?",
+      "options": {
+        "a": "Software update",
+        "b": "Malicious software designed to harm systems",
+        "c": "A type of antivirus",
+        "d": "Network hardware"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CS8",
+      "topic": "Cyber Security",
+      "question": "What is a zero-day vulnerability?",
+      "options": {
+        "a": "A vulnerability known for a long time",
+        "b": "A vulnerability unknown to the vendor and no patch available",
+        "c": "A vulnerability that affects zero devices",
+        "d": "A type of firewall"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CS9",
+      "topic": "Cyber Security",
+      "question": "What is two-factor authentication (2FA)?",
+      "options": {
+        "a": "Using one password twice",
+        "b": "Using two different authentication methods",
+        "c": "Changing password twice daily",
+        "d": "Using two firewalls"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CS10",
+      "topic": "Cyber Security",
+      "question": "What is a brute force attack?",
+      "options": {
+        "a": "A physical attack on servers",
+        "b": "Trying all possible passwords to gain access",
+        "c": "Stealing data from servers",
+        "d": "Creating malware"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DB5",
+      "topic": "Databases",
+      "question": "What is a foreign key in a database?",
+      "options": {
+        "a": "A key used to access foreign countries",
+        "b": "A key that references the primary key of another table",
+        "c": "A backup key",
+        "d": "A key that encrypts data"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "DB6",
+      "topic": "Databases",
+      "question": "What is a JOIN in SQL?",
+      "options": {
+        "a": "Combining rows from two or more tables based on a condition",
+        "b": "Deleting table rows",
+        "c": "Creating a new table",
+        "d": "Updating records"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DB7",
+      "topic": "Databases",
+      "question": "What is an index in a database?",
+      "options": {
+        "a": "A list of all tables",
+        "b": "A structure that improves query retrieval speed",
+        "c": "A type of table",
+        "d": "A backup mechanism"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DB8",
+      "topic": "Databases",
+      "question": "What is the purpose of database backup?",
+      "options": {
+        "a": "To speed up queries",
+        "b": "To protect data from loss due to failures",
+        "c": "To delete old data",
+        "d": "To improve security"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "DB9",
+      "topic": "Databases",
+      "question": "What does CRUD stand for in database operations?",
+      "options": {
+        "a": "Create, Read, Update, Delete",
+        "b": "Cool, Rapid, Unified, Data",
+        "c": "Comprehensive, Reliable, Unified, Database",
+        "d": "Connect, Receive, Upload, Download"
+      },
+      "answer": "a",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "DB10",
+      "topic": "Databases",
+      "question": "What is a database schema?",
+      "options": {
+        "a": "The structure defining tables, columns, and relationships",
+        "b": "A backup of the database",
+        "c": "A type of query",
+        "d": "A security protocol"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PS5",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is the importance of breaking down a problem into smaller parts?",
+      "options": {
+        "a": "To waste more time",
+        "b": "To make it easier to understand and solve",
+        "c": "To confuse the developer",
+        "d": "It has no importance"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PS6",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What does Big-Omega (Ω) notation represent?",
+      "options": {
+        "a": "Upper bound on time complexity",
+        "b": "Lower bound on time complexity",
+        "c": "Exact time complexity",
+        "d": "Average case complexity"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PS7",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is a recursive algorithm?",
+      "options": {
+        "a": "An algorithm that never stops",
+        "b": "An algorithm that calls itself",
+        "c": "An algorithm that uses loops",
+        "d": "An algorithm that uses arrays"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PS8",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is the purpose of error handling in problem-solving?",
+      "options": {
+        "a": "To ignore all errors",
+        "b": "To gracefully manage unexpected situations",
+        "c": "To prevent code execution",
+        "d": "To increase code size"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG21",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is the scope of a variable in programming?",
+      "options": {
+        "a": "The entire program",
+        "b": "The range where a variable can be accessed",
+        "c": "Only within functions",
+        "d": "Only within loops"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG22",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is method overloading in OOP?",
+      "options": {
+        "a": "Using same method multiple times",
+        "b": "Creating multiple methods with same name but different parameters",
+        "c": "Deleting method definitions",
+        "d": "Renaming methods"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG23",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is stdin in programming?",
+      "options": {
+        "a": "Standard input stream",
+        "b": "Standard internal terminal",
+        "c": "Static input number",
+        "d": "Software termination input"
+      },
+      "answer": "a",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG24",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What does printf() do in C?",
+      "options": {
+        "a": "Reads input",
+        "b": "Prints formatted output to console",
+        "c": "Creates variables",
+        "d": "Declares functions"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG25",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is a pointer in C++?",
+      "options": {
+        "a": "A variable holding a value",
+        "b": "A variable storing a memory address",
+        "c": "A function parameter",
+        "d": "A type of loop"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PROG26",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is the difference between '=' and '==' in programming?",
+      "options": {
+        "a": "No difference",
+        "b": "'=' is assignment, '==' is comparison",
+        "c": "'==' is assignment, '=' is comparison",
+        "d": "Both are used for comparison only"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG27",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is the 'this' keyword in OOP?",
+      "options": {
+        "a": "Refers to the class",
+        "b": "Refers to the current object instance",
+        "c": "Refers to the parent class",
+        "d": "A syntax rule"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG28",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is inheritance in OOP?",
+      "options": {
+        "a": "Creating multiple classes",
+        "b": "One class acquiring properties and methods from another",
+        "c": "Copying code from one program to another",
+        "d": "Creating variables"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG29",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is abstraction in OOP?",
+      "options": {
+        "a": "Hiding complex details and showing only functionality",
+        "b": "Creating multiple objects",
+        "c": "Using abstract names",
+        "d": "Removing code"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG30",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is a constructor in OOP?",
+      "options": {
+        "a": "A method to destroy objects",
+        "b": "A method to build something",
+        "c": "A special method called when an object is created",
+        "d": "A type of loop"
+      },
+      "answer": "c",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "DSA17",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is the time complexity of Bubble Sort in the best case?",
+      "options": {
+        "a": "O(1)",
+        "b": "O(n)",
+        "c": "O(n log n)",
+        "d": "O(n²)"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA18",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is the difference between DFS and BFS?",
+      "options": {
+        "a": "DFS goes deep first, BFS goes wide first",
+        "b": "BFS goes deep first, DFS goes wide first",
+        "c": "No difference",
+        "d": "Only DFS exists"
+      },
+      "answer": "a",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DSA19",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is the space complexity of Merge Sort?",
+      "options": {
+        "a": "O(1)",
+        "b": "O(log n)",
+        "c": "O(n)",
+        "d": "O(n²)"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA20",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is a balanced tree?",
+      "options": {
+        "a": "A tree with all nodes at the same height",
+        "b": "A tree where heights of left and right subtrees differ minimally",
+        "c": "A tree with only two nodes",
+        "d": "A tree that never grows"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA21",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is the in-order traversal of a binary search tree?",
+      "options": {
+        "a": "Sorted order",
+        "b": "Level order",
+        "c": "Reverse order",
+        "d": "Random order"
+      },
+      "answer": "a",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DSA22",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is a min-heap?",
+      "options": {
+        "a": "A tree where parent nodes are larger than children",
+        "b": "A tree where parent nodes are smaller than children",
+        "c": "A tree with minimal elements",
+        "d": "A tree that shrinks"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA23",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is the Fibonacci sequence commonly used for in algorithm practice?",
+      "options": {
+        "a": "Sorting",
+        "b": "Searching",
+        "c": "Dynamic Programming practice",
+        "d": "Hashing"
+      },
+      "answer": "c",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "DSA24",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is the greedy algorithm?",
+      "options": {
+        "a": "An algorithm that makes locally optimal choices",
+        "b": "An algorithm that is greedy for memory",
+        "c": "An algorithm that never terminates",
+        "d": "An algorithm used for sorting only"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "OS13",
+      "topic": "Operating Systems",
+      "question": "What is virtual memory?",
+      "options": {
+        "a": "Memory that doesn't physically exist",
+        "b": "A technique using disk space as an extension of RAM",
+        "c": "Memory used only by virtual machines",
+        "d": "Cache memory"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS14",
+      "topic": "Operating Systems",
+      "question": "What is paging in memory management?",
+      "options": {
+        "a": "Dividing memory into fixed-size blocks",
+        "b": "Creating pages of code",
+        "c": "Numbering memory locations",
+        "d": "Printing memory contents"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "OS15",
+      "topic": "Operating Systems",
+      "question": "What is a mutex lock?",
+      "options": {
+        "a": "Multiple locks",
+        "b": "Mutual exclusion lock for synchronization",
+        "c": "A type of memory",
+        "d": "A scheduling algorithm"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS16",
+      "topic": "Operating Systems",
+      "question": "What is the difference between preemptive and non-preemptive scheduling?",
+      "options": {
+        "a": "No difference",
+        "b": "Preemptive allows CPU to be taken away; non-preemptive doesn't",
+        "c": "Non-preemptive is faster",
+        "d": "Preemptive is only for threads"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS17",
+      "topic": "Operating Systems",
+      "question": "What is the ready queue in process scheduling?",
+      "options": {
+        "a": "A queue of processes waiting for I/O",
+        "b": "A queue of processes ready to be executed",
+        "c": "A queue of terminated processes",
+        "d": "A queue of new processes"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "OS18",
+      "topic": "Operating Systems",
+      "question": "What is starvation in process scheduling?",
+      "options": {
+        "a": "When a process never gets CPU time",
+        "b": "When memory is full",
+        "c": "When I/O is slow",
+        "d": "When a process crashes"
+      },
+      "answer": "a",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS19",
+      "topic": "Operating Systems",
+      "question": "What does FIFO stand for in process scheduling?",
+      "options": {
+        "a": "First In, First Out",
+        "b": "First In, Final Out",
+        "c": "Flexible Instruction, Fixed Object",
+        "d": "Forward Interrupt, Forward Output"
+      },
+      "answer": "a",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "OS20",
+      "topic": "Operating Systems",
+      "question": "What is the purpose of an interrupt handler?",
+      "options": {
+        "a": "To interrupt long processes",
+        "b": "To handle asynchronous events from hardware or software",
+        "c": "To prevent interrupts",
+        "d": "To delete interrupt signals"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE13",
+      "topic": "Software Engineering",
+      "question": "What is a use case in software design?",
+      "options": {
+        "a": "A case that is useful",
+        "b": "A description of how a user interacts with the system",
+        "c": "A type of test",
+        "d": "A design pattern"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE14",
+      "topic": "Software Engineering",
+      "question": "What is the SDLC?",
+      "options": {
+        "a": "Software Development Life Cycle",
+        "b": "System Design Logic Component",
+        "c": "Software Data Life Component",
+        "d": "System Development Language Code"
+      },
+      "answer": "a",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SE15",
+      "topic": "Software Engineering",
+      "question": "What is refactoring in software development?",
+      "options": {
+        "a": "Rewriting entire code from scratch",
+        "b": "Restructuring code without changing its external behavior",
+        "c": "Adding new features",
+        "d": "Fixing compilation errors"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE16",
+      "topic": "Software Engineering",
+      "question": "What is technical debt in software development?",
+      "options": {
+        "a": "Cost of software licenses",
+        "b": "Accumulated consequences of poor coding practices",
+        "c": "Debt related to hardware",
+        "d": "Cost of developers"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "SE17",
+      "topic": "Software Engineering",
+      "question": "What is a prototype in software development?",
+      "options": {
+        "a": "A final product",
+        "b": "An early model showing system concepts",
+        "c": "A type of design pattern",
+        "d": "A code optimization technique"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE18",
+      "topic": "Software Engineering",
+      "question": "What is the purpose of API documentation?",
+      "options": {
+        "a": "To confuse developers",
+        "b": "To explain how to use an API",
+        "c": "To store API code",
+        "d": "To prevent API usage"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "WEB16",
+      "topic": "Web Development",
+      "question": "What is responsive design?",
+      "options": {
+        "a": "Fast website response",
+        "b": "Design that adapts to different screen sizes",
+        "c": "Reacting quickly to user input",
+        "d": "A type of JavaScript framework"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "WEB17",
+      "topic": "Web Development",
+      "question": "What is a cookie in web development?",
+      "options": {
+        "a": "An edible item",
+        "b": "Small data stored on the client side",
+        "c": "A type of server",
+        "d": "A security protocol"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "WEB18",
+      "topic": "Web Development",
+      "question": "What is the difference between PUT and POST methods?",
+      "options": {
+        "a": "No difference",
+        "b": "PUT updates existing resource; POST creates new resource",
+        "c": "POST updates; PUT creates",
+        "d": "They are interchangeable"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB19",
+      "topic": "Web Development",
+      "question": "What is caching in web development?",
+      "options": {
+        "a": "Storing money temporarily",
+        "b": "Storing frequently accessed data to improve performance",
+        "c": "Clearing browser data",
+        "d": "Removing server files"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB20",
+      "topic": "Web Development",
+      "question": "What is a CDN?",
+      "options": {
+        "a": "Central Data Network",
+        "b": "Content Delivery Network",
+        "c": "Computer Database Network",
+        "d": "Client-Device Network"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB21",
+      "topic": "Web Development",
+      "question": "What is web hosting?",
+      "options": {
+        "a": "A website owner",
+        "b": "Service providing server space for websites",
+        "c": "A type of web browser",
+        "d": "A web development tool"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "WEB22",
+      "topic": "Web Development",
+      "question": "What is XSS attack?",
+      "options": {
+        "a": "Extra Server Security",
+        "b": "Cross-Site Scripting attack",
+        "c": "Extreme Site Search",
+        "d": "XML Site Support"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "AI11",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is regression in machine learning?",
+      "options": {
+        "a": "Going back to previous state",
+        "b": "Predicting continuous values",
+        "c": "Categorizing data",
+        "d": "Deleting data"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI12",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is classification in machine learning?",
+      "options": {
+        "a": "Organizing files",
+        "b": "Predicting discrete categories",
+        "c": "Sorting alphabetically",
+        "d": "Removing duplicates"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI13",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is a training set in machine learning?",
+      "options": {
+        "a": "Data used to teach the model",
+        "b": "Data used to test the model",
+        "c": "Data used in production",
+        "d": "Data that is invalid"
+      },
+      "answer": "a",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI14",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is a test set in machine learning?",
+      "options": {
+        "a": "Data used to train the model",
+        "b": "Data used to evaluate model performance",
+        "c": "Data collected from users",
+        "d": "Data used for backup"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "AI15",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is bias in machine learning models?",
+      "options": {
+        "a": "Preference for certain outcomes",
+        "b": "Error due to oversimplification",
+        "c": "Personal opinion of developers",
+        "d": "Type of dataset"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "AI16",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is variance in machine learning models?",
+      "options": {
+        "a": "Data spread around mean",
+        "b": "Sensitivity to small fluctuations in training data",
+        "c": "Mathematical deviation",
+        "d": "Type of algorithm"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "AI17",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is cross-validation?",
+      "options": {
+        "a": "Validating web forms",
+        "b": "Technique to evaluate model performance using subsets of data",
+        "c": "Checking data types",
+        "d": "Removing invalid data"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CS11",
+      "topic": "Cyber Security",
+      "question": "What is a botnet?",
+      "options": {
+        "a": "A network of legitimate computers",
+        "b": "A network of infected computers controlled remotely",
+        "c": "A type of chess game",
+        "d": "A social network"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CS12",
+      "topic": "Cyber Security",
+      "question": "What is a trojan horse in cybersecurity?",
+      "options": {
+        "a": "A large computer",
+        "b": "Ancient war equipment",
+        "c": "Malware disguised as legitimate software",
+        "d": "A firewall"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CS13",
+      "topic": "Cyber Security",
+      "question": "What is SQL injection?",
+      "options": {
+        "a": "Adding SQL code to databases",
+        "b": "Inserting malicious SQL code into input fields",
+        "c": "Organizing databases",
+        "d": "A type of database query"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CS14",
+      "topic": "Cyber Security",
+      "question": "What is a security audit?",
+      "options": {
+        "a": "Listening to security music",
+        "b": "Systematic examination of security measures",
+        "c": "Counting security devices",
+        "d": "Testing firewall rules"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DB11",
+      "topic": "Databases",
+      "question": "What is a view in SQL?",
+      "options": {
+        "a": "A perspective or opinion",
+        "b": "A virtual table based on a query result",
+        "c": "A type of stored procedure",
+        "d": "A backup of a table"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DB12",
+      "topic": "Databases",
+      "question": "What is a stored procedure?",
+      "options": {
+        "a": "A procedure that is stored in a file",
+        "b": "A prewritten SQL code stored in database",
+        "c": "A type of trigger",
+        "d": "A backup procedure"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DB13",
+      "topic": "Databases",
+      "question": "What is a trigger in databases?",
+      "options": {
+        "a": "A weapon",
+        "b": "Code that automatically executes in response to events",
+        "c": "A starting point",
+        "d": "A type of index"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DB14",
+      "topic": "Databases",
+      "question": "What is normalization used for?",
+      "options": {
+        "a": "To increase database size",
+        "b": "To reduce data redundancy and improve integrity",
+        "c": "To speed up queries",
+        "d": "To delete duplicate tables"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PS9",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is pseudocode?",
+      "options": {
+        "a": "Code that is fake",
+        "b": "Written description of algorithm in plain language",
+        "c": "Code that doesn't work",
+        "d": "Python code"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PS10",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is the time complexity of linear search?",
+      "options": {
+        "a": "O(1)",
+        "b": "O(log n)",
+        "c": "O(n)",
+        "d": "O(n²)"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PS11",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is memoization in algorithm design?",
+      "options": {
+        "a": "Writing memos",
+        "b": "Storing results of expensive function calls",
+        "c": "Memorizing code",
+        "d": "Creating memory backups"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PS12",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is backtracking?",
+      "options": {
+        "a": "Going backward in a file",
+        "b": "Exploring problem space by abandoning paths that fail",
+        "c": "Reversing code execution",
+        "d": "Undoing recent changes"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CN31",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is DHCP used for?",
+      "options": {
+        "a": "Encrypting data",
+        "b": "Automatically assigning IP addresses",
+        "c": "Managing domain names",
+        "d": "Routing packets"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN32",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is the purpose of ARP protocol?",
+      "options": {
+        "a": "Audio Resolution Protocol",
+        "b": "Address Resolution Protocol",
+        "c": "Advanced Routing Path",
+        "d": "Application Response Protocol"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN33",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is the difference between FTTP and FTTH fiber connections?",
+      "options": {
+        "a": "No difference",
+        "b": "FTTP reaches building; FTTH reaches home",
+        "c": "FTTH is faster than FTTP",
+        "d": "They use different towers"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CN34",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is latency in networks?",
+      "options": {
+        "a": "The maximum data transfer rate",
+        "b": "The time delay in data transmission",
+        "c": "The number of hops in a route",
+        "d": "The quality of connection"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN35",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is bandwidth limitation?",
+      "options": {
+        "a": "Maximum data transfer rate a connection can support",
+        "b": "Time taken to send data",
+        "c": "Number of devices connected",
+        "d": "Physical size of the network"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN36",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is the OSI model used for?",
+      "options": {
+        "a": "Describing network operations",
+        "b": "Storing network data",
+        "c": "Creating websites",
+        "d": "Securing networks only"
+      },
+      "answer": "a",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "CN37",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is load balancing in cloud computing?",
+      "options": {
+        "a": "Balancing equipment weight",
+        "b": "Distributing traffic across multiple servers",
+        "c": "Balancing costs",
+        "d": "Organizing file systems"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN38",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is auto-scaling in cloud computing?",
+      "options": {
+        "a": "Automatic height adjustment",
+        "b": "Automatically adjusting resources based on demand",
+        "c": "Scaling fonts automatically",
+        "d": "Adjusting colors automatically"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN39",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What does NAT stand for in networking?",
+      "options": {
+        "a": "Network Address Translation",
+        "b": "Network Application Terminal",
+        "c": "National Address Technology",
+        "d": "Network Attachment Token"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN40",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is the maximum speed of WiFi 6?",
+      "options": {
+        "a": "54 Mbps",
+        "b": "433 Mbps",
+        "c": "9.6 Gbps",
+        "d": "100 Mbps"
+      },
+      "answer": "c",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PROG31",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is operator precedence in programming?",
+      "options": {
+        "a": "The order of operators in code",
+        "b": "Priority order in which operations are executed",
+        "c": "Type of operator",
+        "d": "Mathematical operators only"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG32",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What does the += operator do?",
+      "options": {
+        "a": "Adds equal numbers",
+        "b": "Increment and assign",
+        "c": "Compares equality",
+        "d": "Adds strings"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG33",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is a nested loop?",
+      "options": {
+        "a": "A loop inside another loop",
+        "b": "A loop that is repeated",
+        "c": "A loop with complex condition",
+        "d": "A loop that skips iterations"
+      },
+      "answer": "a",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG34",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is function recursion?",
+      "options": {
+        "a": "A function that repeats",
+        "b": "A function that calls itself",
+        "c": "A function inside another function",
+        "d": "A type of loop function"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG35",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What does argc and argv represent in C?",
+      "options": {
+        "a": "Arguments count and values vector",
+        "b": "Array global count and variables",
+        "c": "Arguments code and version",
+        "d": "Array global code and vector"
+      },
+      "answer": "a",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PROG36",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is the difference between local and global variables?",
+      "options": {
+        "a": "No difference",
+        "b": "Local is inside function; global is everywhere",
+        "c": "Global is inside function; local is everywhere",
+        "d": "Local uses more memory"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG37",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is a callback function?",
+      "options": {
+        "a": "Function that calls back the user",
+        "b": "Function passed as argument to another function",
+        "c": "Function that returns values",
+        "d": "Function that is called twice"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PROG38",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is the purpose of the 'static' keyword?",
+      "options": {
+        "a": "To create noise",
+        "b": "To make variable persist across function calls",
+        "c": "To freeze code",
+        "d": "To prevent execution"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG39",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is a lambda function?",
+      "options": {
+        "a": "Greek letter",
+        "b": "Anonymous function defined inline",
+        "c": "A type of class",
+        "d": "A rare error"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PROG40",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is method chaining in OOP?",
+      "options": {
+        "a": "Creating chain of objects",
+        "b": "Calling multiple methods sequentially on same object",
+        "c": "Linking multiple classes",
+        "d": "Sequential method invocation"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA25",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is the time complexity of binary search?",
+      "options": {
+        "a": "O(1)",
+        "b": "O(log n)",
+        "c": "O(n)",
+        "d": "O(n²)"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA26",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is the most efficient general-purpose sorting algorithm?",
+      "options": {
+        "a": "Bubble Sort",
+        "b": "Quick Sort or Merge Sort",
+        "c": "Insertion Sort",
+        "d": "Selection Sort"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA27",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is a circular queue?",
+      "options": {
+        "a": "A queue with circular links",
+        "b": "A queue where last element links to first",
+        "c": "A queue that moves in circles",
+        "d": "A queue with no beginning"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA28",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is a doubly linked list?",
+      "options": {
+        "a": "Two linked lists",
+        "b": "Linked list with two pointers per node",
+        "c": "List copied twice",
+        "d": "List with duplicate data"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA29",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is the time complexity of accessing nth element in linked list?",
+      "options": {
+        "a": "O(1)",
+        "b": "O(log n)",
+        "c": "O(n)",
+        "d": "O(n²)"
+      },
+      "answer": "c",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA30",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is a trie data structure?",
+      "options": {
+        "a": "A tree for storing strings",
+        "b": "A type of balanced tree",
+        "c": "A graph structure",
+        "d": "A sorting method"
+      },
+      "answer": "a",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DSA31",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is Kruskal's algorithm used for?",
+      "options": {
+        "a": "Sorting data",
+        "b": "Finding shortest paths",
+        "c": "Finding minimum spanning tree",
+        "d": "Graph coloring"
+      },
+      "answer": "c",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DSA32",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is the time complexity of heap sort?",
+      "options": {
+        "a": "O(n)",
+        "b": "O(n log n)",
+        "c": "O(n²)",
+        "d": "O(log n)"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS21",
+      "topic": "Operating Systems",
+      "question": "What is a background process?",
+      "options": {
+        "a": "A process running behind the scenes",
+        "b": "Process on back of computer",
+        "c": "A hidden process",
+        "d": "Processing background images"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "OS22",
+      "topic": "Operating Systems",
+      "question": "What is a foreground process?",
+      "options": {
+        "a": "Process in front of computer",
+        "b": "A process that interacts with user",
+        "c": "Visible processes only",
+        "d": "Main process of OS"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "OS23",
+      "topic": "Operating Systems",
+      "question": "What is I/O buffering?",
+      "options": {
+        "a": "Creating buffer zones",
+        "b": "Temporary storage for I/O operations",
+        "c": "Input/Output balance",
+        "d": "Buffering along I/O paths"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "OS24",
+      "topic": "Operating Systems",
+      "question": "What is the main purpose of a dispatcher in OS?",
+      "options": {
+        "a": "Dispatching mail",
+        "b": "Allocating CPU to selected process",
+        "c": "Sending messages",
+        "d": "Managing queues"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "OS25",
+      "topic": "Operating Systems",
+      "question": "What is a critical section in OS?",
+      "options": {
+        "a": "Important part of code",
+        "b": "Part of code accessing shared resources",
+        "c": "Critical data only",
+        "d": "Essential functions"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS26",
+      "topic": "Operating Systems",
+      "question": "What is a race condition?",
+      "options": {
+        "a": "Competing in races",
+        "b": "Unpredictable behavior when multiple processes access resource",
+        "c": "Running processes faster",
+        "d": "Concurrent processes only"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "SE19",
+      "topic": "Software Engineering",
+      "question": "What is the Waterfall model?",
+      "options": {
+        "a": "A development model flowing in one direction",
+        "b": "A method to develop water management software",
+        "c": "A testing methodology",
+        "d": "A design pattern"
+      },
+      "answer": "a",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SE20",
+      "topic": "Software Engineering",
+      "question": "What is the Spiral model?",
+      "options": {
+        "a": "Helical process with increasing risk management",
+        "b": "A circular development process",
+        "c": "Spiraling up in quality",
+        "d": "A testing spiral"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE21",
+      "topic": "Software Engineering",
+      "question": "What is unit testing?",
+      "options": {
+        "a": "Testing only once",
+        "b": "Testing individual components in isolation",
+        "c": "Testing in units of code",
+        "d": "Testing on one machine"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SE22",
+      "topic": "Software Engineering",
+      "question": "What is integration testing?",
+      "options": {
+        "a": "Testing individual units",
+        "b": "Testing combined components together",
+        "c": "Testing data integration only",
+        "d": "Testing API integration only"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SE23",
+      "topic": "Software Engineering",
+      "question": "What is system testing?",
+      "options": {
+        "a": "Testing operating system",
+        "b": "Testing complete integrated system",
+        "c": "Testing system files",
+        "d": "Testing system kernel"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SE24",
+      "topic": "Software Engineering",
+      "question": "What is acceptance testing?",
+      "options": {
+        "a": "Accepting all tests",
+        "b": "Testing if system meets user requirements",
+        "c": "Approval by developers only",
+        "d": "Final code review"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB23",
+      "topic": "Web Development",
+      "question": "What is GraphQL?",
+      "options": {
+        "a": "Graph algebra language",
+        "b": "Query language for APIs",
+        "c": "A type of database",
+        "d": "Graphic query language"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB24",
+      "topic": "Web Development",
+      "question": "What are Web Components?",
+      "options": {
+        "a": "Parts of a website",
+        "b": "Reusable encapsulated components for web",
+        "c": "Website building blocks",
+        "d": "HTML elements only"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB25",
+      "topic": "Web Development",
+      "question": "What is a progressive web app (PWA)?",
+      "options": {
+        "a": "App that improves gradually",
+        "b": "Web app with native app features",
+        "c": "App with progress bar",
+        "d": "Advanced website"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB26",
+      "topic": "Web Development",
+      "question": "What is webpack?",
+      "options": {
+        "a": "A website packing tool",
+        "b": "Module bundler for JavaScript",
+        "c": "Web package manager",
+        "d": "Packaging web content"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB27",
+      "topic": "Web Development",
+      "question": "What is middleware in web development?",
+      "options": {
+        "a": "Software in the middle",
+        "b": "Functions that process requests/responses",
+        "c": "Middle layer of code",
+        "d": "Central server"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB28",
+      "topic": "Web Development",
+      "question": "What is ORM (Object-Relational Mapping)?",
+      "options": {
+        "a": "Organizing objects in database",
+        "b": "Mapping program objects to database tables",
+        "c": "Object reference mapping",
+        "d": "Data organization method"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI18",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is the curse of dimensionality?",
+      "options": {
+        "a": "Problem with many dimensions in data",
+        "b": "Data with too many features for model performance",
+        "c": "High-dimensional graphics issue",
+        "d": "Complex geometry problem"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "AI19",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is a decision tree?",
+      "options": {
+        "a": "Tree made of wood for decisions",
+        "b": "Tree-like model for classification/regression",
+        "c": "Visual representation of choices",
+        "d": "Hierarchical data structure"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI20",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is random forest?",
+      "options": {
+        "a": "A forest chosen randomly",
+        "b": "Ensemble of decision trees",
+        "c": "Random data collection",
+        "d": "Forest simulation model"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI21",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is SVM (Support Vector Machine)?",
+      "options": {
+        "a": "System Virtual Machine",
+        "b": "Algorithm for classification and regression",
+        "c": "Support vector math",
+        "d": "Server virtual machine"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CS15",
+      "topic": "Cyber Security",
+      "question": "What is end-to-end encryption?",
+      "options": {
+        "a": "Encrypting from beginning to end",
+        "b": "Only sender and receiver can read message",
+        "c": "Encrypting all end points",
+        "d": "Final encryption stage"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CS16",
+      "topic": "Cyber Security",
+      "question": "What is a keylogger?",
+      "options": {
+        "a": "A key storage device",
+        "b": "Malware that records keyboard inputs",
+        "c": "A type of keyboard",
+        "d": "Logging function for keys"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DB15",
+      "topic": "Databases",
+      "question": "What is database replication?",
+      "options": {
+        "a": "Repeating database name",
+        "b": "Copying database to multiple locations",
+        "c": "Duplicating tables",
+        "d": "Creating backup copy"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DB16",
+      "topic": "Databases",
+      "question": "What is database partitioning?",
+      "options": {
+        "a": "Dividing database into separate sections",
+        "b": "Partitioning hard disk",
+        "c": "Splitting queries",
+        "d": "Dividing CPU load"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PS13",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is a flowchart?",
+      "options": {
+        "a": "Chart showing water flow",
+        "b": "Visual representation of algorithm steps",
+        "c": "Flow of program execution",
+        "d": "Data flow diagram"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PS14",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is Big-Theta (Θ) notation?",
+      "options": {
+        "a": "Both upper and lower bounds",
+        "b": "Exact time complexity",
+        "c": "Average case analysis",
+        "d": "Tight asymptotic bound"
+      },
+      "answer": "d",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PS15",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is a state space search?",
+      "options": {
+        "a": "Searching in outer space",
+        "b": "Exploring solution space by examining states",
+        "c": "Data search in database",
+        "d": "Searching for states on map"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PS16",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is optimization in problem-solving?",
+      "options": {
+        "a": "Making something optimal",
+        "b": "Finding best solution given constraints",
+        "c": "Improving speed only",
+        "d": "Reducing code only"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG41",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is the difference between arrays and lists?",
+      "options": {
+        "a": "No difference",
+        "b": "Arrays are fixed size; lists are dynamic",
+        "c": "Lists are faster",
+        "d": "Arrays use more memory"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG42",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is a string in most programming languages?",
+      "options": {
+        "a": "A physical string",
+        "b": "An immutable sequence of characters",
+        "c": "A type of array",
+        "d": "A link to text file"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG43",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What does 'break' statement do?",
+      "options": {
+        "a": "Breaks the program",
+        "b": "Exits loop immediately",
+        "c": "Skips current iteration",
+        "d": "Pauses execution"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG44",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What does 'continue' statement do?",
+      "options": {
+        "a": "Continues forever",
+        "b": "Skips current iteration and continues",
+        "c": "Exits the program",
+        "d": "Stops the loop"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "PROG45",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is pass-by-value?",
+      "options": {
+        "a": "Passing a value through function",
+        "b": "Function receives copy of argument",
+        "c": "Ignoring argument values",
+        "d": "Passing without returning"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG46",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is pass-by-reference?",
+      "options": {
+        "a": "Passing reference to original variable",
+        "b": "Passing a copy",
+        "c": "Passing only the type",
+        "d": "Passing without parameters"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG47",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is method overriding in OOP?",
+      "options": {
+        "a": "Preventing method use",
+        "b": "Redefining parent class method in child class",
+        "c": "Overwriting method definition",
+        "d": "Stopping method execution"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG48",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is an interface in OOP?",
+      "options": {
+        "a": "Program interface only",
+        "b": "Contract defining methods without implementation",
+        "c": "User interface",
+        "d": "Connection between programs"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA33",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is breadth-first search (BFS)?",
+      "options": {
+        "a": "Searching from root to every level",
+        "b": "Traversing level by level",
+        "c": "Searching based on width",
+        "d": "Exploring breadth direction"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA34",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is depth-first search (DFS)?",
+      "options": {
+        "a": "Searching to maximum depth first",
+        "b": "Exploring deeply into branches",
+        "c": "Searching by depth value",
+        "d": "Following tree depth"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DSA35",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is a red-black tree?",
+      "options": {
+        "a": "Tree with red and black nodes",
+        "b": "Self-balancing binary search tree",
+        "c": "Colored data structure",
+        "d": "Two different tree types"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DSA36",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is a segment tree?",
+      "options": {
+        "a": "Tree divided into segments",
+        "b": "Data structure for range queries",
+        "c": "Tree splitting branches",
+        "d": "Linear segment storage"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS27",
+      "topic": "Operating Systems",
+      "question": "What is a pipe in Unix/Linux?",
+      "options": {
+        "a": "Physical pipe",
+        "b": "Mechanism for inter-process communication",
+        "c": "Memory pipe",
+        "d": "Pipeline of commands"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS28",
+      "topic": "Operating Systems",
+      "question": "What is a socket in networking OS?",
+      "options": {
+        "a": "Physical socket",
+        "b": "Endpoint for network communication",
+        "c": "Outlet for connection",
+        "d": "Plugging connection"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS29",
+      "topic": "Operating Systems",
+      "question": "What is swap space?",
+      "options": {
+        "a": "Exchanging data",
+        "b": "Disk space used as virtual memory",
+        "c": "Trading memory",
+        "d": "Swapping programs"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS30",
+      "topic": "Operating Systems",
+      "question": "What is a zombie process?",
+      "options": {
+        "a": "Process that is dead but not gone",
+        "b": "Child process terminated but parent hasn't collected status",
+        "c": "Process that won't die",
+        "d": "Malfunctioning process"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "SE25",
+      "topic": "Software Engineering",
+      "question": "What is a design pattern?",
+      "options": {
+        "a": "Visual design style",
+        "b": "Reusable solution to common software problem",
+        "c": "Pattern in data",
+        "d": "Following a pattern"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE26",
+      "topic": "Software Engineering",
+      "question": "What is MVC architecture?",
+      "options": {
+        "a": "Multiple View Components",
+        "b": "Model-View-Controller pattern",
+        "c": "Main View Code",
+        "d": "Multiple Virtual Components"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE27",
+      "topic": "Software Engineering",
+      "question": "What is DRY principle?",
+      "options": {
+        "a": "Dry code",
+        "b": "Don't Repeat Yourself",
+        "c": "Development Requirement Year",
+        "d": "Direct Release Yield"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SE28",
+      "topic": "Software Engineering",
+      "question": "What is SOLID principle?",
+      "options": {
+        "a": "Solid programming",
+        "b": "Five design principles",
+        "c": "System Organization Layer Interface Design",
+        "d": "Structured Object Logic Interface Design"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB29",
+      "topic": "Web Development",
+      "question": "What is a REST endpoint?",
+      "options": {
+        "a": "Resting point in website",
+        "b": "Specific URL for API resource",
+        "c": "Last point of REST",
+        "d": "Remaining endpoint"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB30",
+      "topic": "Web Development",
+      "question": "What is SOAP?",
+      "options": {
+        "a": "Cleaning agent",
+        "b": "Simple Object Access Protocol",
+        "c": "Server-Object Access Process",
+        "d": "Service Oriented Architecture Protocol"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB31",
+      "topic": "Web Development",
+      "question": "What is OAuth?",
+      "options": {
+        "a": "Old authentication",
+        "b": "Open standard for authentication",
+        "c": "Object authorization",
+        "d": "Online authorization"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB32",
+      "topic": "Web Development",
+      "question": "What is WebSocket?",
+      "options": {
+        "a": "Socket on web page",
+        "b": "Full-duplex communication channel",
+        "c": "Web connection point",
+        "d": "Wireless socket"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "WEB33",
+      "topic": "Web Development",
+      "question": "What is CORS policy?",
+      "options": {
+        "a": "Course policy",
+        "b": "Security mechanism for cross-origin requests",
+        "c": "Correction policy",
+        "d": "Core operations rule set"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB34",
+      "topic": "Web Development",
+      "question": "What is server-side rendering?",
+      "options": {
+        "a": "Rendering on server only",
+        "b": "Server generates HTML before sending to client",
+        "c": "Rendering server side by side",
+        "d": "Separate server rendering"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI22",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is k-means clustering?",
+      "options": {
+        "a": "Clustering k number of items",
+        "b": "Partitioning data into k clusters",
+        "c": "k-th mean calculation",
+        "d": "Multiple means clustering"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI23",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is dimensionality reduction?",
+      "options": {
+        "a": "Reducing dimensions of building",
+        "b": "Reducing feature set while preserving information",
+        "c": "Dimension sizing",
+        "d": "Data shrinking"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI24",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is PCA (Principal Component Analysis)?",
+      "options": {
+        "a": "Personal Computer Analysis",
+        "b": "Technique for dimensionality reduction",
+        "c": "Primary Component Architecture",
+        "d": "Pre-processing Components Analysis"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "AI25",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is hyperparameter tuning?",
+      "options": {
+        "a": "Tuning audio quality",
+        "b": "Optimizing model parameters before training",
+        "c": "Adjusting data parameters",
+        "d": "Tuning hyperlinks"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CS17",
+      "topic": "Cyber Security",
+      "question": "What is a firewall rule?",
+      "options": {
+        "a": "Rule made of fire",
+        "b": "Policy defining allowed/denied traffic",
+        "c": "Fire safety rule",
+        "d": "Burning algorithm"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CS18",
+      "topic": "Cyber Security",
+      "question": "What is penetration testing?",
+      "options": {
+        "a": "Testing wall thickness",
+        "b": "Authorized security testing for vulnerabilities",
+        "c": "Inserting test data",
+        "d": "Deep penetration analysis"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DB17",
+      "topic": "Databases",
+      "question": "What is query optimization?",
+      "options": {
+        "a": "Making queries faster",
+        "b": "Improving query performance",
+        "c": "Optimistic querying",
+        "d": "Query tuning only"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DB18",
+      "topic": "Databases",
+      "question": "What is database normalization?",
+      "options": {
+        "a": "Making database normal",
+        "b": "Organizing data to reduce redundancy",
+        "c": "Database standardization",
+        "d": "Normalizing values"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PS17",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is dynamic programming?",
+      "options": {
+        "a": "Programming dynamically",
+        "b": "Method combining overlapping subproblems",
+        "c": "Dynamic behavior program",
+        "d": "Rapid programming"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PS18",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is heuristic approach?",
+      "options": {
+        "a": "Trial and error search",
+        "b": "Practical technique for faster solutions",
+        "c": "Eureka approach",
+        "d": "Theoretical analysis"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PS19",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is amortized analysis?",
+      "options": {
+        "a": "Average case over time",
+        "b": "Analysis of average cost per operation",
+        "c": "Paying gradually",
+        "d": "Time payment analysis"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PS20",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is computational complexity?",
+      "options": {
+        "a": "Difficult computation",
+        "b": "Study of resources needed by algorithms",
+        "c": "Computing complexity",
+        "d": "Computational difficulty measure"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG49",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is a constructor overloading?",
+      "options": {
+        "a": "Multiple constructors in same class",
+        "b": "Overloading constructors with different parameters",
+        "c": "Constructor that loads over",
+        "d": "Multiple class constructors"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG50",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is a virtual function in C++?",
+      "options": {
+        "a": "Function that doesn't exist",
+        "b": "Function that can be overridden in derived classes",
+        "c": "Function in virtual memory",
+        "d": "Simulated function"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DSA37",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is a suffix array?",
+      "options": {
+        "a": "Array with suffix notation",
+        "b": "Array of all suffixes of a string",
+        "c": "Array added as suffix",
+        "d": "Suffix-based sorting"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DSA38",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is the Fibonacci heap?",
+      "options": {
+        "a": "Heap with Fibonacci structure",
+        "b": "Heap with better amortized bounds",
+        "c": "Heap using Fibonacci numbers",
+        "d": "Fibonacci sequence heap"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS31",
+      "topic": "Operating Systems",
+      "question": "What is terminal emulation?",
+      "options": {
+        "a": "Terminal at the end",
+        "b": "Software simulating physical terminal",
+        "c": "Text terminal",
+        "d": "Command line interface"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "OS32",
+      "topic": "Operating Systems",
+      "question": "What is a boot loader?",
+      "options": {
+        "a": "Loader for boots",
+        "b": "Program that initializes OS at startup",
+        "c": "Loading boot sequence",
+        "d": "Starting loader program"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "SE29",
+      "topic": "Software Engineering",
+      "question": "What is version control?",
+      "options": {
+        "a": "Controlling software version",
+        "b": "System tracking code changes",
+        "c": "Version management only",
+        "d": "Controlling program updates"
+      },
+      "answer": "b",
+      "difficulty": "Easy"
+    },
+    {
+      "id": "SE30",
+      "topic": "Software Engineering",
+      "question": "What is a branch in version control?",
+      "options": {
+        "a": "Tree branch",
+        "b": "Independent line of development",
+        "c": "Branching code logic",
+        "d": "Program branches"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB35",
+      "topic": "Web Development",
+      "question": "What is API rate limiting?",
+      "options": {
+        "a": "Limiting API quality",
+        "b": "Restricting API request frequency",
+        "c": "Rating API calls",
+        "d": "Speed limiting API"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB36",
+      "topic": "Web Development",
+      "question": "What is containerization?",
+      "options": {
+        "a": "Putting code in container",
+        "b": "Packaging application with dependencies",
+        "c": "Container for data",
+        "d": "Containerizing objects"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI26",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is ensemble learning?",
+      "options": {
+        "a": "Learning together",
+        "b": "Combining multiple models for better prediction",
+        "c": "Musical ensemble learning",
+        "d": "Group learning method"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "AI27",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is gradient descent?",
+      "options": {
+        "a": "Descending with gradients",
+        "b": "Optimization algorithm for minimizing loss",
+        "c": "Grade descent",
+        "d": "Reducing gradient values"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CS19",
+      "topic": "Cyber Security",
+      "question": "What is a sandbox in cybersecurity?",
+      "options": {
+        "a": "Sandbox on beach",
+        "b": "Isolated environment for testing malware",
+        "c": "Clean sandbox",
+        "d": "Sandboxing application"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CS20",
+      "topic": "Cyber Security",
+      "question": "What is threat modeling?",
+      "options": {
+        "a": "Modeling threats on computer",
+        "b": "Identifying potential security threats",
+        "c": "Creating threat models",
+        "d": "Analyzing threat data"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DB19",
+      "topic": "Databases",
+      "question": "What is sharding?",
+      "options": {
+        "a": "Breaking database into pieces",
+        "b": "Distributing data across multiple servers",
+        "c": "Shard collection",
+        "d": "Database fragmentation"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DB20",
+      "topic": "Databases",
+      "question": "What is CAP theorem?",
+      "options": {
+        "a": "Hat theorem",
+        "b": "Consistency, Availability, Partition tolerance tradeoff",
+        "c": "Computer Availability Principle",
+        "d": "Core Application Protocol"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CN41",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is a proxy server?",
+      "options": {
+        "a": "Server that represents another server",
+        "b": "Intermediary between client and server",
+        "c": "Proxy to real server",
+        "d": "Alternative server"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN42",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is BGP protocol?",
+      "options": {
+        "a": "Border Graph Protocol",
+        "b": "Border Gateway Protocol",
+        "c": "Basic Gateway Process",
+        "d": "Broadcast Gateway Path"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "SE31",
+      "topic": "Software Engineering",
+      "question": "What is pair programming?",
+      "options": {
+        "a": "Programming in pairs",
+        "b": "Two programmers working on same code",
+        "c": "Pairing up for testing",
+        "d": "Two separate programs"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE32",
+      "topic": "Software Engineering",
+      "question": "What is code smell?",
+      "options": {
+        "a": "Code that smells bad",
+        "b": "Indicator of potential deeper design problem",
+        "c": "Smelly code",
+        "d": "Bad code quality"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CS21",
+      "topic": "Cyber Security",
+      "question": "What is a certificate authority?",
+      "options": {
+        "a": "Authority for certificates",
+        "b": "Organization issuing digital certificates",
+        "c": "Certificate issuing company",
+        "d": "Authorized certificate holder"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CS22",
+      "topic": "Cyber Security",
+      "question": "What is SSL/TLS?",
+      "options": {
+        "a": "Secure Socket Layer / Transport Layer Security",
+        "b": "Server-Side Logic/Transport",
+        "c": "System Security Layer/Terminal Link Security",
+        "d": "Session Service Layer/Transmission Link"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CS23",
+      "topic": "Cyber Security",
+      "question": "What is a privilege escalation attack?",
+      "options": {
+        "a": "Promoting privileges",
+        "b": "Gaining higher access than authorized",
+        "c": "Escalating privileges normally",
+        "d": "Increasing system access level"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CS24",
+      "topic": "Cyber Security",
+      "question": "What is a honeypot in cybersecurity?",
+      "options": {
+        "a": "Honey storage",
+        "b": "Decoy system to attract attackers",
+        "c": "Trap for viruses",
+        "d": "Attractive security system"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DB21",
+      "topic": "Databases",
+      "question": "What is OLTP?",
+      "options": {
+        "a": "Online Transaction Processing",
+        "b": "Online Testing Protocol",
+        "c": "Operational Layer Transfer Protocol",
+        "d": "Open-ended Transaction Processor"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DB22",
+      "topic": "Databases",
+      "question": "What is OLAP?",
+      "options": {
+        "a": "Online Analytical Processing",
+        "b": "Online Application Protocol",
+        "c": "Open-ended Application Logic",
+        "d": "Operational Level Analysis Protocol"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DB23",
+      "topic": "Databases",
+      "question": "What is data warehouse?",
+      "options": {
+        "a": "Warehouse storing data",
+        "b": "Large repository for historical/analytical data",
+        "c": "Storing warehouse information",
+        "d": "Database for warehouses"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DB24",
+      "topic": "Databases",
+      "question": "What is ETL in databases?",
+      "options": {
+        "a": "Extract, Transform, Load",
+        "b": "Execute, Test, Link",
+        "c": "Enterprise Transfer Language",
+        "d": "Extended Transaction Logic"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI28",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is backpropagation?",
+      "options": {
+        "a": "Going back in propagation",
+        "b": "Algorithm for training neural networks",
+        "c": "Reverse propagation",
+        "d": "Backward movement algorithm"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "AI29",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is a convolutional neural network?",
+      "options": {
+        "a": "Network with convolution",
+        "b": "Neural network for image processing",
+        "c": "Convolved network",
+        "d": "Convoluting neurons"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "AI30",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is RNN?",
+      "options": {
+        "a": "Recurrent Neural Network",
+        "b": "Real Neural Network",
+        "c": "Reconfigurable Network Node",
+        "d": "Rapid Neuronal Network"
+      },
+      "answer": "a",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "AI31",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is LSTM?",
+      "options": {
+        "a": "Long Short-Term Memory",
+        "b": "Large Scale Training Model",
+        "c": "Linear Sequential Transfer Model",
+        "d": "Latest Sequential Training Method"
+      },
+      "answer": "a",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "WEB37",
+      "topic": "Web Development",
+      "question": "What is lazy loading?",
+      "options": {
+        "a": "Loading slowly",
+        "b": "Deferring loading of non-critical resources",
+        "c": "Postponed loading",
+        "d": "Delaying page load"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB38",
+      "topic": "Web Development",
+      "question": "What is code splitting?",
+      "options": {
+        "a": "Splitting code files",
+        "b": "Dividing code into smaller chunks for loading",
+        "c": "Separating code logic",
+        "d": "Division of code"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB39",
+      "topic": "Web Development",
+      "question": "What is tree shaking?",
+      "options": {
+        "a": "Shaking code structure",
+        "b": "Removing unused code from bundle",
+        "c": "Tree data structure removal",
+        "d": "Organizing code tree"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "WEB40",
+      "topic": "Web Development",
+      "question": "What is a service worker?",
+      "options": {
+        "a": "Worker serving a service",
+        "b": "Background script enabling offline functionality",
+        "c": "Service providing worker",
+        "d": "Employee working on service"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS33",
+      "topic": "Operating Systems",
+      "question": "What is page replacement?",
+      "options": {
+        "a": "Replacing a web page",
+        "b": "Removing page from memory when full",
+        "c": "Page exchange mechanism",
+        "d": "Replacing memory pages"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS34",
+      "topic": "Operating Systems",
+      "question": "What is LRU page replacement?",
+      "options": {
+        "a": "Legal Requirement Unit",
+        "b": "Least Recently Used replacement policy",
+        "c": "Long Range Unit",
+        "d": "Latest Retrievable Unit"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DSA39",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is KMP algorithm?",
+      "options": {
+        "a": "Knuth-Morris-Pratt string matching",
+        "b": "Key Management Protocol",
+        "c": "Knowledge Mapping Protocol",
+        "d": "Kernel Memory Process"
+      },
+      "answer": "a",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DSA40",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is Rabin-Karp algorithm?",
+      "options": {
+        "a": "Rabbit carpool algorithm",
+        "b": "String searching algorithm using hashing",
+        "c": "Rabbit k-patterns",
+        "d": "Rapid key parser"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PROG51",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is tail recursion?",
+      "options": {
+        "a": "Recursive call at end of function",
+        "b": "Recursion with only one tail",
+        "c": "Ending recursion gracefully",
+        "d": "Final recursive call"
+      },
+      "answer": "a",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PROG52",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is functional programming?",
+      "options": {
+        "a": "Function-based programming",
+        "b": "Programming using pure functions and immutability",
+        "c": "Functional approach to coding",
+        "d": "Functions everywhere"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CN43",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is IGMP protocol?",
+      "options": {
+        "a": "Internet Group Management Protocol",
+        "b": "Integrated Gateway Management Protocol",
+        "c": "Internal Group Message Protocol",
+        "d": "Internet Gateway Mapping Protocol"
+      },
+      "answer": "a",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CN44",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is VLAN?",
+      "options": {
+        "a": "Virtual Local Area Network",
+        "b": "Visible Local Area Network",
+        "c": "Very Large Area Network",
+        "d": "Versatile Link Access Network"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PS21",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is the stable sort?",
+      "options": {
+        "a": "Sort that stays stable",
+        "b": "Sort maintaining relative order of equal elements",
+        "c": "Solidly stable sorting",
+        "d": "Permanently stable sort"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PS22",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is unstable sort?",
+      "options": {
+        "a": "Sort that is unreliable",
+        "b": "Sort that doesn't preserve order of equal elements",
+        "c": "Volatile sorting method",
+        "d": "Changing sort order"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE33",
+      "topic": "Software Engineering",
+      "question": "What is the observer pattern?",
+      "options": {
+        "a": "Pattern for observing",
+        "b": "Design pattern for one-to-many dependencies",
+        "c": "Observing code patterns",
+        "d": "Pattern observation"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE34",
+      "topic": "Software Engineering",
+      "question": "What is the factory pattern?",
+      "options": {
+        "a": "Factory for anything",
+        "b": "Design pattern for object creation",
+        "c": "Creating like factory",
+        "d": "Factory assembly pattern"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE35",
+      "topic": "Software Engineering",
+      "question": "What is devops?",
+      "options": {
+        "a": "Developer organization",
+        "b": "Development and Operations integration",
+        "c": "Development operationalization",
+        "d": "Developer ops setup"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI32",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is attention mechanism?",
+      "options": {
+        "a": "Paying attention to data",
+        "b": "Mechanism allowing focus on relevant parts",
+        "c": "Attention-based processing",
+        "d": "Focus and concentration method"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "AI33",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is transfer learning?",
+      "options": {
+        "a": "Transferring learning between people",
+        "b": "Using knowledge from one task for another",
+        "c": "Transfer of machine learning",
+        "d": "Transferring training data"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "AI34",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is data augmentation?",
+      "options": {
+        "a": "Increasing data size",
+        "b": "Creating synthetic data to expand training set",
+        "c": "Augmenting data quality",
+        "d": "Enlarging dataset"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "AI35",
+      "topic": "AI / Machine Learning and Data Analytics",
+      "question": "What is batch normalization?",
+      "options": {
+        "a": "Normalizing batch data",
+        "b": "Normalizing inputs to each layer",
+        "c": "Batch-based normalization",
+        "d": "Standard batch processing"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CS25",
+      "topic": "Cyber Security",
+      "question": "What is public key cryptography?",
+      "options": {
+        "a": "Cryptography with public keys only",
+        "b": "Using key pairs (public and private)",
+        "c": "Making all keys public",
+        "d": "Public cryptographic method"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CS26",
+      "topic": "Cyber Security",
+      "question": "What is RSA encryption?",
+      "options": {
+        "a": "Request-Send-Acknowledge",
+        "b": "Rivest-Shamir-Adleman asymmetric algorithm",
+        "c": "Rapid Secure Algorithm",
+        "d": "Real-time Security Algorithm"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CS27",
+      "topic": "Cyber Security",
+      "question": "What is hash function?",
+      "options": {
+        "a": "Function that hashes data",
+        "b": "One-way function producing fixed-size output",
+        "c": "Hashing algorithm for organization",
+        "d": "Function organizing data"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "CS28",
+      "topic": "Cyber Security",
+      "question": "What is digital signature?",
+      "options": {
+        "a": "Digital version of handwritten signature",
+        "b": "Ensuring data authenticity and non-repudiation",
+        "c": "Signature in digital format",
+        "d": "Using digital pen to sign"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DB25",
+      "topic": "Databases",
+      "question": "What is acid properties in database?",
+      "options": {
+        "a": "Acidic properties",
+        "b": "Atomicity, Consistency, Isolation, Durability",
+        "c": "Access Control, Integration, Data, Storage",
+        "d": "Acquisition, Certification, Integration, Display"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "DB26",
+      "topic": "Databases",
+      "question": "What is a deadlock in databases?",
+      "options": {
+        "a": "Lock that is dead",
+        "b": "Circular wait of transactions",
+        "c": "Locked database",
+        "d": "Dead system lock"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DB27",
+      "topic": "Databases",
+      "question": "What is log-based recovery?",
+      "options": {
+        "a": "Relogging recovery process",
+        "b": "Using transaction logs to recover database",
+        "c": "Logging and recovery together",
+        "d": "Log file recovery method"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DB28",
+      "topic": "Databases",
+      "question": "What is the Z-order curve in databases?",
+      "options": {
+        "a": "Curve shaped like Z",
+        "b": "Space-filling curve for spatial indexing",
+        "c": "Z-axis ordering",
+        "d": "Zigzag database pattern"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PS23",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is a topological sort?",
+      "options": {
+        "a": "Sorting by topology",
+        "b": "Linear ordering of DAG vertices",
+        "c": "Topic-based organization",
+        "d": "Organizing topics"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PS24",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is a strongly connected component?",
+      "options": {
+        "a": "Component that is strong",
+        "b": "Maximal set of vertices reachable from each other",
+        "c": "Connected strong vertices",
+        "d": "Strong connectivity measure"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PS25",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is Huffman coding?",
+      "options": {
+        "a": "Coding huffed data",
+        "b": "Lossless data compression using variable-length codes",
+        "c": "Making huffing sounds",
+        "d": "Huffing compression"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PS26",
+      "topic": "Problem Solving And Analytical Skills",
+      "question": "What is edit distance?",
+      "options": {
+        "a": "Distance of editing action",
+        "b": "Minimum edits needed to transform strings",
+        "c": "Edit distance measurement",
+        "d": "Editing measurement"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CN45",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is MPLS routing?",
+      "options": {
+        "a": "Multiprotocol Label Switching",
+        "b": "Multiple Path Label System",
+        "c": "Multi-layer Protocol Logic",
+        "d": "Multiple Protocol Large Scale"
+      },
+      "answer": "a",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "CN46",
+      "topic": "Computer Networks and Cloud Computing",
+      "question": "What is SNMP protocol?",
+      "options": {
+        "a": "Simple Network Management Protocol",
+        "b": "System Network Monitoring Process",
+        "c": "Secure Network Management Protocol",
+        "d": "Server Network Management Protocol"
+      },
+      "answer": "a",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "PROG53",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is currying in functional programming?",
+      "options": {
+        "a": "Currying food for code",
+        "b": "Converting multi-parameter function to nested single-parameter",
+        "c": "Curing code",
+        "d": "Current function application"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "PROG54",
+      "topic": "Programming (C++/Java/Python)",
+      "question": "What is a closure?",
+      "options": {
+        "a": "Closed function",
+        "b": "Function with access to enclosing scope",
+        "c": "Closing a program",
+        "d": "Completion closure"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DSA41",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is Dijkstra's algorithm?",
+      "options": {
+        "a": "Algorithm for famous person",
+        "b": "Finding shortest path in weighted graphs",
+        "c": "Directed algorithm",
+        "d": "Direction-based algorithm"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "DSA42",
+      "topic": "Data Structures & Algorithms",
+      "question": "What is Floyd-Warshall algorithm?",
+      "options": {
+        "a": "Authors' names algorithm",
+        "b": "Finding shortest paths between all pairs",
+        "c": "Floating-point algorithm",
+        "d": "Forward-warning algorithm"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "OS35",
+      "topic": "Operating Systems",
+      "question": "What is a message queue?",
+      "options": {
+        "a": "Queue for messages",
+        "b": "Asynchronous communication mechanism",
+        "c": "Message organization queue",
+        "d": "Queuing messages"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "OS36",
+      "topic": "Operating Systems",
+      "question": "What is shared memory?",
+      "options": {
+        "a": "Memory shared by users",
+        "b": "Memory accessible by multiple processes",
+        "c": "Shared storage memory",
+        "d": "Commonly shared memory"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "WEB41",
+      "topic": "Web Development",
+      "question": "What is a microservice architecture?",
+      "options": {
+        "a": "Small service structure",
+        "b": "Application composed of loosely coupled services",
+        "c": "Microscopic services",
+        "d": "Microchip-based services"
+      },
+      "answer": "b",
+      "difficulty": "Hard"
+    },
+    {
+      "id": "WEB42",
+      "topic": "Web Development",
+      "question": "What is Docker?",
+      "options": {
+        "a": "Physical container",
+        "b": "Containerization platform for applications",
+        "c": "Docking station",
+        "d": "Docker for ships"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE36",
+      "topic": "Software Engineering",
+      "question": "What is continuous deployment?",
+      "options": {
+        "a": "Continuing deployment process",
+        "b": "Automatically deploying to production",
+        "c": "Continuous product delivery",
+        "d": "Ongoing deployment"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    },
+    {
+      "id": "SE37",
+      "topic": "Software Engineering",
+      "question": "What is continuous delivery?",
+      "options": {
+        "a": "Delivering continuously",
+        "b": "Automating release process to production-ready state",
+        "c": "Continuous sending",
+        "d": "Product kept delivering"
+      },
+      "answer": "b",
+      "difficulty": "Medium"
+    }
+  ]
+}
